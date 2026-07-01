@@ -1,0 +1,9 @@
+{
+  "latest_version": 10,
+  "force_update": true,
+  "update_url": "https://up.apanch.ir/ApanchVPN-v2.0.apk",
+
+  "broadcast": true,
+  "message_title": "آپدیت جدید",
+  "message_text": "نسخه 2.0 منتشر شد. برای ادامه استفاده برنامه را آپدیت کنید."
+}
